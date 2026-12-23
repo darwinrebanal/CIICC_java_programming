@@ -2,7 +2,11 @@ package chapter2;
 import java.util.Scanner;
 
 public class DaysOfTheMonth {
+    int quantity = 3;
+    double price = 12.50; 
+    public String name = "figures";
     public static void main(String[] args) {
+        
         System.out.println("Enter a month value: ");
         Scanner input = new Scanner(System.in);
         int MonthValue = input.nextInt();

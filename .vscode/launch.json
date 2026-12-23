@@ -1,0 +1,175 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "ArrayLesson",
+            "request": "launch",
+            "mainClass": "chapter4.ArrayLesson",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "Lion",
+            "request": "launch",
+            "mainClass": "chapter1.Lion",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "helloWorldApp",
+            "request": "launch",
+            "mainClass": "chapter1.helloWorldApp",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "Task4",
+            "request": "launch",
+            "mainClass": "chapter3.Task4",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "Task5",
+            "request": "launch",
+            "mainClass": "chapter3.Task5",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "Task6",
+            "request": "launch",
+            "mainClass": "chapter3.Task6",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "DateTimeLesson",
+            "request": "launch",
+            "mainClass": "chapter3.DateTimeLesson",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "Constructor1Lesson",
+            "request": "launch",
+            "mainClass": "chapter1.Constructor1Lesson",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "HelloWorldApp",
+            "request": "launch",
+            "mainClass": "chapter1.HelloWorldApp",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "InstanceIniLesson",
+            "request": "launch",
+            "mainClass": "chapter1.InstanceIniLesson",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "chapter1.Main",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "ReferenceLesson",
+            "request": "launch",
+            "mainClass": "chapter1.ReferenceLesson",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "Toys",
+            "request": "launch",
+            "mainClass": "chapter1.Toys",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "DaysOfTheMonth",
+            "request": "launch",
+            "mainClass": "chapter2.DaysOfTheMonth",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "DoWhileStatement",
+            "request": "launch",
+            "mainClass": "chapter2.DoWhileStatement",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "ForEachStatement",
+            "request": "launch",
+            "mainClass": "chapter2.ForEachStatement",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "IfStatement",
+            "request": "launch",
+            "mainClass": "chapter2.IfStatement",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "JavaOperators",
+            "request": "launch",
+            "mainClass": "chapter2.JavaOperators",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "LabelSample",
+            "request": "launch",
+            "mainClass": "chapter2.LabelSample",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "Task1",
+            "request": "launch",
+            "mainClass": "chapter2.Task1",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "WhileStatement",
+            "request": "launch",
+            "mainClass": "chapter2.WhileStatement",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "ArrayListLesson",
+            "request": "launch",
+            "mainClass": "chapter3.ArrayListLesson",
+            "projectName": "CIICC_java_programming_c504771a"
+        },
+        {
+            "type": "java",
+            "name": "ConstructorLesson",
+            "request": "launch",
+            "mainClass": "chapter4.ConstructorLesson",
+            "projectName": "CIICC_java_programming_c504771a"
+        }
+    ]
+}
